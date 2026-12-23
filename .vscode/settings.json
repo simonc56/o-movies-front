@@ -7,11 +7,13 @@
   "editor.formatOnSave": true,
   "editor.formatOnSaveMode": "file",
   "editor.detectIndentation": true,
-  "editor.rulers": [80],
+  "editor.rulers": [
+    80
+  ],
   "editor.tabSize": 2,
   "editor.codeActionsOnSave": {
-  "source.fixAll": "explicit",
-  "source.organizeImports": "explicit"
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
   },
   "files.exclude": {
     "USE_GITIGNORE": true
@@ -24,7 +26,6 @@
     "html",
     "markdown"
   ],
-  "javascript.validate.enable": false,
   "search.exclude": {
     "**/node_modules": true,
     "**/dist": true,

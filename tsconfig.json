@@ -2,20 +2,24 @@
   "compilerOptions": {
     "target": "ESNext",
     "useDefineForClassFields": true,
-    "lib": ["DOM", "DOM.Iterable", "ESNext"],
-    "types": ["react", "@reduxjs/toolkit", "axios"],
-    "allowSyntheticDefaultImports": true,
-    "esModuleInterop": true,
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
+    "types": [
+      "react",
+      "@reduxjs/toolkit",
+      "axios"
+    ],
     "module": "ESNext",
     "skipLibCheck": true,
-
     /* Node mode */
     "moduleResolution": "bundler",
     "isolatedModules": true,
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
-
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,
