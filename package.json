@@ -21,7 +21,7 @@
     "@mantine/carousel": "^9.3.2",
     "@mantine/core": "^9.3.2",
     "@mantine/dates": "^9.3.2",
-    "@mantine/form": "^9.3.2",
+    "@mantine/form": "^9.9.2",
     "@mantine/hooks": "^9.3.2",
     "@mantine/modals": "^9.3.2",
     "@mantine/notifications": "^9.3.2",

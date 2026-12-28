@@ -198,8 +198,8 @@ importers:
         specifier: ^9.3.2
         version: 9.3.2(@mantine/core@9.3.2(@mantine/hooks@9.3.2(react@19.3.1))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@mantine/hooks@9.3.2(react@19.3.1))(dayjs@1.11.21)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@mantine/form':
-        specifier: ^9.3.2
-        version: 9.3.2(react@19.3.1)
+        specifier: ^9.9.2
+        version: 9.9.2(react@19.3.1)
       '@mantine/hooks':
         specifier: ^9.3.2
         version: 9.3.2(react@19.3.1)
@@ -578,8 +578,8 @@ packages:
       react: ^19.2.0
       react-dom: ^19.2.0
 
-  '@mantine/form@9.3.2':
-    resolution: {integrity: sha512-jWEXcx8hhddOsny+q/lFtVToNS3VBJYICrkfFMWJsN+WAZamnPItWTPLqulTYVp1T8uma9MsEZ1LX4kqWUFANA==}
+  '@mantine/form@9.9.2':
+    resolution: {integrity: sha512-Oe+8Wz6HrVVLMi7d3Jm+QKxFqcrfw6TbzloJf6fagaKzZ5NSwqz2bhxc/4WYnebesJvElVTtbXgz5wxApksW4Q==}
     peerDependencies:
       react: ^19.2.0
 
@@ -3045,7 +3045,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@mantine/form@9.3.2(react@19.3.1)':
+  '@mantine/form@9.9.2(react@19.3.1)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       fast-deep-equal: 3.1.3
